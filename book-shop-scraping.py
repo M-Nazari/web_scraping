@@ -7,7 +7,7 @@ Created on Fri Aug 22 21:23:28 2025
 
 import requests
 from bs4 import BeautifulSoup
-import re
+
 
 url = "https://www.iranketab.ir/"
 
